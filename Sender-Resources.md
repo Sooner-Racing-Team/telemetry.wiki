@@ -10,5 +10,6 @@ The resources below may be used to create the new `send_data.ino` port. If you h
 - [max31855.rs project](https://github.com/cs2dsb/max31855.rs): It seems that everyone and their mother is using the new MAX31855. Since there's no max6675 (thermocouple) library in Rust, we should make our own! We can start by looking to (and copying from) this project! (;
      - It's only one file with around 100 lines of code. Pretty easy to modify into our needs!
      - [Adafruit's MAX6675-library](https://github.com/adafruit/MAX6675-library): We can also look at this existing Adafruit C library for inspiration.
+     - Note: MAX6675 production is discontinued - and has been for at least a decade. It might be worth upgrading the component itself so we can avoid building a library and also utilize more reliable hardware. This idea is particularly important if the new car's components are... new! 
      - [MAX6675 Specsheet](https://cdn-shop.adafruit.com/datasheets/MAX6675.pdf): b/c we need to see pinouts, details, etc.
 - [HC-12 Rust Lib](https://crates.io/crates/hc12-at): a simple library to abstract over the HC-12. (just another thing we don't have to build. we love our good friend barafael!!)
