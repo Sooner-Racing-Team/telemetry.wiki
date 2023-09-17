@@ -1,0 +1,13 @@
+The resources below may be used to create the new `send_data.ino` port. If you have something to add to the list, please include its name, link, and a description of why it could be useful. 
+
+## Resources
+
+- [mpu6050 docs.rs](https://docs.rs/mpu6050/latest/mpu6050/): A replacement for the old `Adafruit_MPU6050.h` library - our accelerometer of choice. 
+     - Uses [embedded_hal](https://github.com/rust-embedded/embedded-hal) to abstract over the technical nonsense. 
+     - Requires a "concrete `embedded_hal` implementation." We'd probably just use the default for Arduino boards: [`avr-hal`](https://github.com/Rahix/avr-hal).
+- ['22-23 `send-data.ino`](https://github.com/Sooner-Racing-Team/Working-Telemetry/blob/main/send_data/send_data.ino): the old version of the binary. 
+- [Awesome Embedded Rust](https://github.com/rust-embedded/awesome-embedded-rust): a giant list of helpful things for Rust on embedded systems.
+- [max31855.rs project](https://github.com/cs2dsb/max31855.rs): It seems that everyone and their mother is using the new MAX31855. Since there's no max6675 (thermocouple) library in Rust, we should make our own! We can start by looking to (and copying from) this project! (;
+     - It's only one file with around 100 lines of code. Pretty easy to modify into our needs!
+     - [Adafruit's MAX6675-library](https://github.com/adafruit/MAX6675-library): We can also look at this existing Adafruit C library for inspiration.
+     - [MAX6675 Specsheet](https://cdn-shop.adafruit.com/datasheets/MAX6675.pdf): b/c we need to see pinouts, details, etc. 
