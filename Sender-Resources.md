@@ -14,3 +14,4 @@ The resources below may be used to create the new `send_data.ino` port. If you h
      - Note: MAX6675 production is discontinued - and has been for at least a decade. It might be worth upgrading the component itself so we can avoid building a library and also utilize more reliable hardware. This idea is particularly important if the new car's components are... new! 
      - [MAX6675 Specsheet](https://cdn-shop.adafruit.com/datasheets/MAX6675.pdf): b/c we need to see pinouts, details, etc.
 - [HC-12 Rust Lib](https://crates.io/crates/hc12-at): a simple library to abstract over the HC-12. (just another thing we don't have to build. we love our good friend barafael!!)
+- [embdded-msgpack](https://lib.rs/crates/embedded-msgpack): the "default" MessagePack impl in Rust doesn't support `#[no_std]`, so this implementation is ([probably](https://github.com/3Hren/msgpack-rust/issues/186#issuecomment-1030743787)) required. 
